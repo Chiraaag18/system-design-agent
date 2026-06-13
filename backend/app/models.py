@@ -45,3 +45,7 @@ class Message(BaseModel):
 class SocraticRequest(BaseModel):
     simulation_state: SimulationResult
     messages: List[Message]
+
+class TutorRequest(BaseModel):
+    current_chapter: str
+    messages: List[Message]
